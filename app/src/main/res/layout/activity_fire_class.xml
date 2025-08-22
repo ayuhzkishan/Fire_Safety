@@ -1,0 +1,419 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212"
+    android:scrollbars="vertical"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Enhanced Header Section -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#1E1E1E"
+            android:padding="8dp"
+            android:layout_marginBottom="24dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvHeader"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📋 Fire Class Identifier"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="#FF6B6B"
+                android:gravity="center"
+                android:paddingBottom="4dp" />
+
+            <TextView
+                android:id="@+id/tvSubHeader"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tap a class to learn typical fuels and the right extinguishers."
+                android:textSize="15sp"
+                android:textColor="#B0B0B0"
+                android:gravity="center"
+                android:lineSpacingExtra="2dp" />
+        </LinearLayout>
+
+        <!-- Enhanced Class A -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardClassA"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="8dp"
+            app:cardBackgroundColor="#2A2A2A"
+            android:foreground="?attr/selectableItemBackground">
+
+            <LinearLayout
+                android:padding="20dp"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingBottom="8dp">
+
+                    <TextView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:text="A"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:textColor="#FFFFFF"
+                        android:background="#FF5722"
+                        android:gravity="center"
+                        android:layout_marginEnd="12dp" />
+
+                    <TextView
+                        android:id="@+id/titleA"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:text="🔥 Ordinary Combustibles"
+                        android:textColor="#FF6B6B"
+                        android:textStyle="bold"
+                        android:textSize="18sp" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/examplesA"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Examples: wood, paper, cloth, trash, many plastics"
+                    android:paddingTop="8dp"
+                    android:textSize="15sp"
+                    android:textColor="#E0E0E0"
+                    android:lineSpacingExtra="2dp" />
+
+                <TextView
+                    android:id="@+id/extinguishersA"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="✅ Use: Water, Foam, Wet Chemical"
+                    android:textStyle="italic"
+                    android:textColor="#4CAF50"
+                    android:paddingTop="8dp"
+                    android:textSize="14sp" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Enhanced Class B -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardClassB"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="8dp"
+            app:cardBackgroundColor="#2A2A2A"
+            android:foreground="?attr/selectableItemBackground">
+
+            <LinearLayout
+                android:padding="20dp"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingBottom="8dp">
+
+                    <TextView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:text="B"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:textColor="#FFFFFF"
+                        android:background="#FF9800"
+                        android:gravity="center"
+                        android:layout_marginEnd="12dp" />
+
+                    <TextView
+                        android:id="@+id/titleB"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:text="🛢 Flammable Liquids &amp; Gases"
+                        android:textColor="#FF6B6B"
+                        android:textStyle="bold"
+                        android:textSize="18sp" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/examplesB"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Examples: petrol, diesel, oil-based paints, solvents, LPG"
+                    android:paddingTop="8dp"
+                    android:textSize="15sp"
+                    android:textColor="#E0E0E0"
+                    android:lineSpacingExtra="2dp" />
+
+                <TextView
+                    android:id="@+id/extinguishersB"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="✅ Use: Foam (AFFF), CO₂, Dry Powder\n❌ Avoid water jets"
+                    android:textStyle="italic"
+                    android:textColor="#4CAF50"
+                    android:paddingTop="8dp"
+                    android:textSize="14sp"
+                    android:lineSpacingExtra="2dp" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Enhanced Class C -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardClassC"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="8dp"
+            app:cardBackgroundColor="#2A2A2A"
+            android:foreground="?attr/selectableItemBackground">
+
+            <LinearLayout
+                android:padding="20dp"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingBottom="8dp">
+
+                    <TextView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:text="C"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:textColor="#FFFFFF"
+                        android:background="#2196F3"
+                        android:gravity="center"
+                        android:layout_marginEnd="12dp" />
+
+                    <TextView
+                        android:id="@+id/titleC"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:text="💨 Flammable Gases"
+                        android:textColor="#FF6B6B"
+                        android:textStyle="bold"
+                        android:textSize="18sp" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/examplesC"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Examples: propane, butane, methane, natural gas"
+                    android:paddingTop="8dp"
+                    android:textSize="15sp"
+                    android:textColor="#E0E0E0"
+                    android:lineSpacingExtra="2dp" />
+
+                <TextView
+                    android:id="@+id/extinguishersC"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="✅ Use: Dry Powder (specialized for gas)\n⚠️ First isolate supply"
+                    android:textStyle="italic"
+                    android:textColor="#4CAF50"
+                    android:paddingTop="8dp"
+                    android:textSize="14sp"
+                    android:lineSpacingExtra="2dp" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Enhanced Class D -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardClassD"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="8dp"
+            app:cardBackgroundColor="#2A2A2A"
+            android:foreground="?attr/selectableItemBackground">
+
+            <LinearLayout
+                android:padding="20dp"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingBottom="8dp">
+
+                    <TextView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:text="D"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:textColor="#FFFFFF"
+                        android:background="#9C27B0"
+                        android:gravity="center"
+                        android:layout_marginEnd="12dp" />
+
+                    <TextView
+                        android:id="@+id/titleD"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:text="🔩 Combustible Metals"
+                        android:textColor="#FF6B6B"
+                        android:textStyle="bold"
+                        android:textSize="18sp" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/examplesD"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Examples: magnesium, titanium, sodium, potassium, aluminum powders"
+                    android:paddingTop="8dp"
+                    android:textSize="15sp"
+                    android:textColor="#E0E0E0"
+                    android:lineSpacingExtra="2dp" />
+
+                <TextView
+                    android:id="@+id/extinguishersD"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="✅ Use: Class D Dry Powder (specialized)\n❌ Never water/foam"
+                    android:textStyle="italic"
+                    android:textColor="#4CAF50"
+                    android:paddingTop="8dp"
+                    android:textSize="14sp"
+                    android:lineSpacingExtra="2dp" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Enhanced Class K -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardClassK"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="8dp"
+            app:cardBackgroundColor="#2A2A2A"
+            android:foreground="?attr/selectableItemBackground">
+
+            <LinearLayout
+                android:padding="20dp"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:paddingBottom="8dp">
+
+                    <TextView
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:text="K"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        android:textColor="#FFFFFF"
+                        android:background="#795548"
+                        android:gravity="center"
+                        android:layout_marginEnd="12dp" />
+
+                    <TextView
+                        android:id="@+id/titleK"
+                        android:layout_width="0dp"
+                        android:layout_weight="1"
+                        android:layout_height="wrap_content"
+                        android:text="🍳 Cooking Oils &amp; Fats"
+                        android:textColor="#FF6B6B"
+                        android:textStyle="bold"
+                        android:textSize="18sp" />
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="(Class F in EU)"
+                    android:textSize="12sp"
+                    android:textColor="#888888"
+                    android:textStyle="italic"
+                    android:paddingBottom="8dp" />
+
+                <TextView
+                    android:id="@+id/examplesK"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Examples: deep fryers, vegetable/animal oils and fats"
+                    android:paddingTop="8dp"
+                    android:textSize="15sp"
+                    android:textColor="#E0E0E0"
+                    android:lineSpacingExtra="2dp" />
+
+                <TextView
+                    android:id="@+id/extinguishersK"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="✅ Use: Wet Chemical (K-Class)\n❌ Never water — risk of splatter/explosion"
+                    android:textStyle="italic"
+                    android:textColor="#4CAF50"
+                    android:paddingTop="8dp"
+                    android:textSize="14sp"
+                    android:lineSpacingExtra="2dp" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Enhanced Footer Note -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#1B2D1B"
+            android:padding="16dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:id="@+id/tvNoteElectrical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="💡 Note: Live electrical fires are typically handled with CO₂ or Dry Powder. Many standards treat 'electrical' as a condition (not a separate class)."
+                android:textSize="13sp"
+                android:textColor="#4CAF50"
+                android:lineSpacingExtra="2dp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

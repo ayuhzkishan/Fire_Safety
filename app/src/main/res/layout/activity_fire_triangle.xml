@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="16dp"
+    android:background="@drawable/bg_gradient">
+
+    <!-- Title Section -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#FFFFFF"
+        android:padding="12dp"
+        android:layout_marginBottom="16dp"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔥 Fire Triangle Simulation 🔺"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#D32F2F"
+            android:gravity="center" />
+    </LinearLayout>
+
+    <!-- Fire Image Container -->
+    <LinearLayout
+        android:layout_width="180dp"
+        android:layout_height="180dp"
+        android:background="#FFEBEE"
+        android:gravity="center"
+        android:layout_marginBottom="16dp">
+
+        <ImageView
+            android:id="@+id/fireImage"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:src="@drawable/ic_fire"
+            android:background="#FFE0E0"
+            android:padding="10dp" />
+    </LinearLayout>
+
+    <!-- Explanation Section -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#FFFFFF"
+        android:padding="12dp"
+        android:layout_marginBottom="16dp"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/explanationText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fire needs Fuel, Heat, and Oxygen to burn.\nRemove any one to stop the fire!"
+            android:textSize="14sp"
+            android:textColor="#424242"
+            android:gravity="center"
+            android:lineSpacingExtra="2dp" />
+    </LinearLayout>
+
+    <!-- Triangle Buttons Layout -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_marginBottom="16dp">
+
+        <!-- Top Button (Heat) -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/removeHeat"
+            android:layout_width="150dp"
+            android:layout_height="45dp"
+            android:text="🔥 Remove Heat"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            android:background="@drawable/emergency_button_style"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Bottom Row (Fuel and Oxygen) -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/removeFuel"
+                android:layout_width="150dp"
+                android:layout_height="45dp"
+                android:text="🪵 Remove Fuel"
+                android:textColor="#FFFFFF"
+                android:textSize="12sp"
+                android:background="@drawable/button_style"
+                android:layout_marginEnd="16dp" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/removeOxygen"
+                android:layout_width="150dp"
+                android:layout_height="45dp"
+                android:text="💨 Remove O₂"
+                android:textColor="#FFFFFF"
+                android:textSize="12sp"
+                android:background="@drawable/button_style" />
+        </LinearLayout>
+    </LinearLayout>
+    <!-- ↑ ADDED MISSING CLOSING TAG HERE -->
+
+    <!-- Reset Button -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/resetFire"
+        android:layout_width="180dp"
+        android:layout_height="50dp"
+        android:text="🔄 Reset Fire"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/about_button_style" />
+
+    <!-- Footer -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:background="#F5F5F5"
+        android:padding="16dp"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="💡 This demonstrates the Fire Triangle theory used in fire safety"
+            android:textSize="14sp"
+            android:textColor="#666666"
+            android:gravity="center" />
+    </LinearLayout>
+
+</LinearLayout>
